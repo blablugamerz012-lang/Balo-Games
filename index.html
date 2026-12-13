@@ -1131,6 +1131,7 @@
     <button type="button" class="sb-btn" data-filter="action"><span class="sb-ico">💥</span> Action</button>
     <button type="button" class="sb-btn" data-filter="adventure"><span class="sb-ico">🗺️</span> Adventure</button>
     <button type="button" class="sb-btn" data-filter="arcade"><span class="sb-ico">🕹️</span> Arcade</button>
+     <button type="button" class="sb-btn" data-filter="car"><span class="sb-ico">🚗</span> Car Games</button>
     <div class="sb-hint">Choose a category to filter the games</div>
   </aside>
 
@@ -1169,6 +1170,7 @@
         <button class="category-btn" type="button" data-cat="action">Action</button>
         <button class="category-btn" type="button" data-cat="adventure">Adventure</button>
         <button class="category-btn" type="button" data-cat="arcade">Arcade</button>
+         <button class="category-btn" type="button" data-cat="car">🚗 Car Games</button>
       </nav>
     </section>
 
@@ -1259,6 +1261,7 @@
         <a onclick="filterGames('action')">Action</a>
         <a onclick="filterGames('adventure')">Adventure</a>
         <a onclick="filterGames('arcade')">Arcade</a>
+      <a onclick="filterGames('car')">Car Games</a>
       </div>
     </div>
     <div class="footer-bottom">© 2026 Balo Games. All Rights Reserved. Original Balo Games content is protected by applicable copyright laws. Third-party content remains the property of its respective owners.</div>
@@ -1330,7 +1333,7 @@
       { title: "Memory Match", cat: "arcade", tags: ["puzzle"], icon: "🧠", image: "games/MATCH%20GAME/thumbnail.svg", preview: "videos/memory-match-preview.mp4", desc: "Find matching cards and test your memory.", path: "games/MATCH%20GAME/memory-match.html" },
       { title: "Snake King", cat: "arcade", tags: ["snake"], icon: "🐍", image: "games/snake-king/thumbnail.svg?v=1", desc: "Classic snake action with mobile and keyboard controls.", path: "games/snake-king/index.html" },
       { title: "Flappy Ball", cat: "arcade", tags: ["flappy", "ball", "skill"], icon: "🐤", image: "games/flappy-ball/thumbnail.svg", preview: "videos/flappy-ball-preview.mp4", desc: "Fly through the pipes, collect coins, and beat your best score.", path: "games/flappy-ball/index.html" },
-      { title: "Fire Car", cat: "action", tags: ["car", "driving", "racing"], icon: "🚗", desc: "Dodge traffic, hit the boost, and build your best run.", path: "games/fire-car/index.html" },
+      { title: "Fire Car", cat: "car", tags: ["car", "driving", "racing"], icon: "🚗", desc: "Dodge traffic, hit the boost, and build your best run.", path: "games/fire-car/index.html" },
       { title: "Adventure Games", cat: "adventure", tags: ["adventure"], icon: "🗺️", desc: "A new adventure is being prepared.", comingSoon: true },
       { title: "More Arcade Games", cat: "arcade", tags: ["arcade"], icon: "🕹️", desc: "More quick-play challenges are on the way.", comingSoon: true }
     ];
@@ -1935,7 +1938,7 @@
       if (bar) bar.remove();
       let list;
       if (filter === "all") list = games;
-      else if (filter === "action" || filter === "adventure" || filter === "arcade")
+      else if (filter === "action" || filter === "adventure" || filter === "arcade" || filter === "car")
         list = games.filter(g => g.cat === filter);
       else
         list = games.filter(g => (g.tags || []).includes(filter));
