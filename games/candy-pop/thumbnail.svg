@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#ff7acb"/><stop offset=".52" stop-color="#9c52e8"/><stop offset="1" stop-color="#39218c"/></linearGradient>
+ <linearGradient id="pink" x2="0" y2="1"><stop stop-color="#ff9fe1"/><stop offset="1" stop-color="#e91e91"/></linearGradient>
+ <linearGradient id="gold" x2="0" y2="1"><stop stop-color="#fff59b"/><stop offset="1" stop-color="#ff9d16"/></linearGradient>
+ <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%"><feGaussianBlur in="SourceAlpha" stdDeviation="9"/><feOffset dy="10"/><feComponentTransfer><feFuncA type="linear" slope=".35"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <pattern id="dots" width="38" height="38" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="2" fill="#fff" opacity=".22"/></pattern>
+</defs>
+<rect width="1200" height="675" rx="34" fill="url(#bg)"/><rect width="1200" height="675" rx="34" fill="url(#dots)"/>
+<circle cx="1040" cy="100" r="150" fill="#ffdc73" opacity=".16"/><circle cx="115" cy="560" r="190" fill="#ffb4e7" opacity=".16"/>
+<g opacity=".9" fill="#fff"><path d="M85 115l10 24 25 3-19 17 5 25-21-13-22 13 6-25-19-17 25-3z"/><path d="M1070 490l8 19 20 2-15 14 4 20-17-10-18 10 5-20-15-14 20-2z"/><circle cx="190" cy="210" r="7"/><circle cx="970" cy="190" r="8"/><circle cx="1090" cy="300" r="6"/></g>
+<g filter="url(#shadow)">
+ <rect x="55" y="55" width="1090" height="565" rx="34" fill="#381b78" opacity=".28" stroke="#fff" stroke-opacity=".35" stroke-width="4"/>
+ <text x="600" y="145" text-anchor="middle" font-family="Arial, sans-serif" font-size="86" font-weight="900" fill="url(#gold)" stroke="#7d2a9f" stroke-width="13" paint-order="stroke">CANDY</text>
+ <text x="600" y="235" text-anchor="middle" font-family="Arial, sans-serif" font-size="105" font-weight="900" fill="#ffb4e5" stroke="#7c1b8b" stroke-width="14" paint-order="stroke">POP!</text>
+ <path d="M575 48l18-32 18 32 37 5-27 25 7 36-35-18-34 18 7-36-27-25z" fill="url(#gold)" stroke="#fff" stroke-width="5"/>
+</g>
+<!-- candy mascot -->
+<g transform="translate(190 365)" filter="url(#shadow)">
+ <circle cx="0" cy="0" r="108" fill="#ffd9f0" stroke="#fff" stroke-width="9"/>
+ <circle cx="-38" cy="-15" r="13" fill="#53235f"/><circle cx="38" cy="-15" r="13" fill="#53235f"/>
+ <circle cx="-34" cy="-20" r="4" fill="#fff"/><circle cx="42" cy="-20" r="4" fill="#fff"/>
+ <path d="M-35 35q35 40 70 0" fill="none" stroke="#d84c87" stroke-width="10" stroke-linecap="round"/>
+ <circle cx="-65" cy="25" r="13" fill="#ff91b9" opacity=".8"/><circle cx="65" cy="25" r="13" fill="#ff91b9" opacity=".8"/>
+ <path d="M-90-90q-65-65-85-5q-5 55 75 35" fill="#9e4de4" stroke="#fff" stroke-width="7"/>
+ <path d="M90-90q65-65 85-5q5 55-75 35" fill="#ff5aa9" stroke="#fff" stroke-width="7"/>
+ <path d="M0-110l18-24 18 24-18 23z" fill="#ffe16b" stroke="#fff" stroke-width="5"/>
+</g>
+<!-- match board -->
+<g transform="translate(400 295)" filter="url(#shadow)">
+ <rect x="0" y="0" width="440" height="265" rx="24" fill="#fff" stroke="#ffdbff" stroke-width="8"/>
+ <g transform="translate(20 20)">
+  <rect width="400" height="225" rx="14" fill="#f4d9ff"/>
+  <g stroke="#fff" stroke-width="5">
+   <rect x="8" y="8" width="118" height="62" rx="13" fill="#ff647f"/><rect x="141" y="8" width="118" height="62" rx="13" fill="#54c8ff"/><rect x="274" y="8" width="118" height="62" rx="13" fill="#ffd34f"/>
+   <rect x="8" y="81" width="118" height="62" rx="13" fill="#8f60e8"/><rect x="141" y="81" width="118" height="62" rx="13" fill="#6bdc8a"/><rect x="274" y="81" width="118" height="62" rx="13" fill="#ff8bc8"/>
+   <rect x="8" y="154" width="118" height="62" rx="13" fill="#ffd34f"/><rect x="141" y="154" width="118" height="62" rx="13" fill="#ff647f"/><rect x="274" y="154" width="118" height="62" rx="13" fill="#54c8ff"/>
+  </g>
+  <g font-size="40" text-anchor="middle" dominant-baseline="central"><text x="67" y="39">♥</text><text x="200" y="39">●</text><text x="333" y="39">★</text><text x="67" y="112">✿</text><text x="200" y="112">◆</text><text x="333" y="112">♥</text><text x="67" y="185">★</text><text x="200" y="185">♥</text><text x="333" y="185">●</text></g>
+ </g>
+</g>
+<!-- callouts -->
+<g filter="url(#shadow)" font-family="Arial,sans-serif" font-weight="900" text-anchor="middle">
+ <rect x="880" y="300" width="220" height="72" rx="22" fill="#ff4f9d" stroke="#fff" stroke-width="4"/><text x="990" y="346" font-size="26" fill="#fff">MATCH 3!</text>
+ <rect x="880" y="395" width="220" height="72" rx="22" fill="#42d69a" stroke="#fff" stroke-width="4"/><text x="990" y="441" font-size="25" fill="#fff">CLEAR JELLY</text>
+ <rect x="880" y="490" width="220" height="72" rx="22" fill="#ffc94f" stroke="#fff" stroke-width="4"/><text x="990" y="536" font-size="25" fill="#69308f">PLAY NOW</text>
+</g>
+<g fill="#fff" font-family="Arial,sans-serif" font-weight="800"><text x="600" y="595" text-anchor="middle" font-size="27">SWEET MATCH • BIG FUN • ENDLESS CANDY!</text></g>
+</svg>
