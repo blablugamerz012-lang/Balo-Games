@@ -1128,9 +1128,6 @@
     <div class="sb-brand">Balo Games</div>
     <div class="sb-sub">Categories</div>
     <button type="button" class="sb-btn active" data-filter="all"><span class="sb-ico">🎮</span> All Games</button>
-    <button type="button" class="sb-btn" data-filter="action"><span class="sb-ico">💥</span> Action</button>
-    <button type="button" class="sb-btn" data-filter="adventure"><span class="sb-ico">🗺️</span> Adventure</button>
-    <button type="button" class="sb-btn" data-filter="arcade"><span class="sb-ico">🕹️</span> Arcade</button>
      <button type="button" class="sb-btn" data-filter="car"><span class="sb-ico">🚗</span> Car Games</button>
     <div class="sb-hint">Choose a category to filter the games</div>
   </aside>
@@ -1170,7 +1167,6 @@
         <button class="category-btn" type="button" data-cat="action">Action</button>
         <button class="category-btn" type="button" data-cat="adventure">Adventure</button>
         <button class="category-btn" type="button" data-cat="arcade">Arcade</button>
-         <button class="category-btn" type="button" data-cat="car"> Car Games</button>
       </nav>
     </section>
 
@@ -1543,7 +1539,7 @@
       showingFavorites = false;
       removeFavMode = false;
       updateFavCount();
-      const list = cat === "all" ? games : games.filter(g => g.cat === cat);
+      const list = cat === "all" ? games.filter(g => g.cat !== "car") : games.filter(g => g.cat === cat);
       const bar = document.getElementById("favPageBar");
       if (bar) bar.remove();
       const titleEl = document.querySelector("#games > .section-title");
@@ -1939,7 +1935,7 @@
       const bar = document.getElementById("favPageBar");
       if (bar) bar.remove();
       let list;
-      if (filter === "all") list = games;
+      if (filter === "all") list = games.filter(g => g.cat !== "car");
       else if (filter === "action" || filter === "adventure" || filter === "arcade" || filter === "car")
         list = games.filter(g => g.cat === filter);
       else
