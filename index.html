@@ -1540,7 +1540,7 @@
       showingFavorites = false;
       removeFavMode = false;
       updateFavCount();
-      const list = cat === "all" ? games.filter(g => g.cat !== "car") : games.filter(g => g.cat === cat);
+      const list = cat === "all" ? games.slice() : games.filter(g => g.cat === cat);
       const bar = document.getElementById("favPageBar");
       if (bar) bar.remove();
       const titleEl = document.querySelector("#games > .section-title");
@@ -1936,7 +1936,7 @@
       const bar = document.getElementById("favPageBar");
       if (bar) bar.remove();
       let list;
-      if (filter === "all") list = games.filter(g => g.cat !== "car");
+      if (filter === "all") list = games.slice();
       else if (filter === "action" || filter === "adventure" || filter === "arcade" || filter === "car")
         list = games.filter(g => g.cat === filter);
       else
