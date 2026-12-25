@@ -17,7 +17,7 @@
 <path fill="#db7c31" d="M935 185h125v220H935z"/><path fill="#17a9c9" d="M935 240h125v45H935z"/>
 <path fill="#7441b9" d="M1075 140h125v265h-125z"/><path fill="#e8a53a" d="M1075 215h125v50h-125z"/>
 </g>
-<g fill="#44b94c"><circle cx="345" cy="300" r="32"/><circle cx="405" cy="280" r="25"/><circle cx="820" cy="292" r="32/><circle cx="885" cy="275" r="24"/></g>
+<g fill="#44b94c"><circle cx="345" cy="300" r="32"/><circle cx="405" cy="280" r="25"/><circle cx="820" cy="292" r="32"/><circle cx="885" cy="275" r="24"/></g>
 <g stroke="#6b452c" stroke-width="12"><path d="M345 300v65M405 280v80M820 292v70M885 275v80"/></g>
 <path d="M0 400L1200 400V675H0Z" fill="url(#road)"/>
 <path d="M0 397L1200 397" stroke="#71d65e" stroke-width="16"/>
